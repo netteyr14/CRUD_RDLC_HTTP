@@ -1,0 +1,25 @@
+from db.db_connections import init_db_conn
+from flask import jsonify
+
+def post_data(query, params=None):
+    conn = init_db_conn()
+    cursor = conn.cursor(dictionary=True)
+    try:
+        cursor.execute(query, params or ())
+        conn.commit()
+        return jsonify("Inserted Successfully")
+    except Exception as e:
+        return jsonify(f"Error: {e}")
+    finally:
+        conn.close()
+        cursor.close()
+    
+def post_student(stud_info):
+    query = """insert into tbl_student (stud_num, fname, lname, course_id) values (%s,%s,%s,%s)"""
+    params = (
+        stud_info.get('stud_num'),
+        stud_info.get('fname'),
+        stud_info.get('lname'),
+        stud_info.get('course_id')
+    )    
+    return post_data(query, params)
