@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\classcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:classcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|c:\\users\\netteyr14\\source\\repos\\prjregis\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\studentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:studentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|c:\\users\\netteyr14\\source\\repos\\prjregis\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|c:\\users\\netteyr14\\source\\repos\\prjregis\\frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmedit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmaddstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmaddstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmaddstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmaddstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\dsstudentdata.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:dsstudentdata.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\rpcprintstudent.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:rpcprintstudent.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22F44A6A-0946-434F-A2D2-824BDF55467B}|prjRegis.csproj|solutionrelative:frmprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmEdit.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmEdit.cs",
+              "RelativeDocumentMoniker": "frmEdit.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmEdit.cs",
+              "RelativeToolTip": "frmEdit.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAWwCUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:05:40.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmAddStudent.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmAddStudent.cs",
+              "RelativeDocumentMoniker": "frmAddStudent.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmAddStudent.cs",
+              "RelativeToolTip": "frmAddStudent.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:07:14.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmEdit.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmEdit.cs",
+              "RelativeDocumentMoniker": "frmEdit.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmEdit.cs [Design]",
+              "RelativeToolTip": "frmEdit.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:02:49.103Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAD4vxsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:38:09.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPrint.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmPrint.cs",
+              "RelativeDocumentMoniker": "frmPrint.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmPrint.cs",
+              "RelativeToolTip": "frmPrint.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:38:37.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "studentObject.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\studentObject.cs",
+              "RelativeDocumentMoniker": "studentObject.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\studentObject.cs",
+              "RelativeToolTip": "studentObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:22:01.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAddStudent.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmAddStudent.cs",
+              "RelativeDocumentMoniker": "frmAddStudent.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmAddStudent.cs [Design]",
+              "RelativeToolTip": "frmAddStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:04:07.549Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "classCon.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\classCon.cs",
+              "RelativeDocumentMoniker": "classCon.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\classCon.cs",
+              "RelativeToolTip": "classCon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:43:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:12:21.112Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dsStudentData.xsd",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\dsStudentData.xsd",
+              "RelativeDocumentMoniker": "dsStudentData.xsd",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\dsStudentData.xsd",
+              "RelativeToolTip": "dsStudentData.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-09-23T19:15:51.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmPrint.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmPrint.cs",
+              "RelativeDocumentMoniker": "frmPrint.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\frmPrint.cs [Design]",
+              "RelativeToolTip": "frmPrint.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T19:00:59.106Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "rpcPrintStudent.rdlc [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\rpcPrintStudent.rdlc",
+              "RelativeDocumentMoniker": "rpcPrintStudent.rdlc",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\prjRegis\\rpcPrintStudent.rdlc [Design]",
+              "RelativeToolTip": "rpcPrintStudent.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-09-23T19:17:05.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

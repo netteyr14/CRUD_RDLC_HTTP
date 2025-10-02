@@ -78,35 +78,38 @@ namespace darceyReviewer
 
         private void dgv_vw_student_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            //gumawa daw ng dgvrow na may name na selected_row_data.
-            //lagyan/i-fill daw yung selected_row_data gamit ang data ng dgv_vw_student(name ng dgv ng form na to).
-            DataGridViewRow selected_row_data = dgv_vw_student.Rows[e.RowIndex];
+            if (e.RowIndex >0) {
+                //gumawa daw ng dgvrow na may name na selected_row_data.
+                //lagyan/i-fill daw yung selected_row_data gamit ang data ng dgv_vw_student(name ng dgv ng form na to).
+                DataGridViewRow selected_row_data = dgv_vw_student.Rows[e.RowIndex];
 
-            //yung cell[0] value daw ni selected_row_data is ilagay dgv_vw_student.Tag
-            //same on the rest pero kay student object mo naman ilalagay.
-            dgv_vw_student.Tag = selected_row_data.Cells[0].Value.ToString();
-            student.stud_num = selected_row_data.Cells[0].Value.ToString();
-            student.fname = selected_row_data.Cells[1].Value.ToString();
-            student.lname = selected_row_data.Cells[2].Value.ToString();
+                //yung cell[0] value daw ni selected_row_data is ilagay dgv_vw_student.Tag
+                //same on the rest pero kay student object mo naman ilalagay.
+                dgv_vw_student.Tag = selected_row_data.Cells[0].Value.ToString();
+                student.stud_num = selected_row_data.Cells[0].Value.ToString();
+                student.fname = selected_row_data.Cells[1].Value.ToString();
+                student.lname = selected_row_data.Cells[2].Value.ToString();
 
-            //student.course_no(see the student_info.cs) is an int data type,
-            //it means na need natin mag pass ng int value.
-            //since selected_row_data.Cells[3].Value.ToString() is actually a string("BSIT","BSHM","BSTM" etc).
-            //we need to find what is the "int equivalent"" nya sa cbo_course(combo box sa form na to)
-            //using cbo_course.FindStringExact(<the actual string value like: BSIT, BSHM, BSTM etc>);
-            //converting it to (0,1,2 etc)
-            //+1 para maging (1,2,3) which is same as cid primary key column on tbl_course
-            student.course_no = cbo_course.FindStringExact(selected_row_data.Cells[3].Value.ToString())+1; 
+                //student.course_no(see the student_info.cs) is an int data type,
+                //it means na need natin mag pass ng int value.
+                //since selected_row_data.Cells[3].Value.ToString() is actually a string("BSIT","BSHM","BSTM" etc).
+                //we need to find what is the "int equivalent"" nya sa cbo_course(combo box sa form na to)
+                //using cbo_course.FindStringExact(<the actual string value like: BSIT, BSHM, BSTM etc>);
+                //converting it to (0,1,2 etc)
+                //+1 para maging (1,2,3) which is same as cid primary key column on tbl_course
+                student.course_no = cbo_course.FindStringExact(selected_row_data.Cells[3].Value.ToString()) + 1;
 
-            //dynamically add the text sa mga textbox mo using student object's variable values
-            txtStudNum.Text = student.stud_num;
-            txtFname.Text = student.fname;
-            txtLname.Text = student.lname;
+                //dynamically add the text sa mga textbox mo using student object's variable values
+                txtStudNum.Text = student.stud_num;
+                txtFname.Text = student.fname;
+                txtLname.Text = student.lname;
 
-            //since na convert natin yung selected_row_data.Cells[3].Value.ToString() to its numeric form based sa cbo_course
-            //we can now use this to set the index.
-            //dynamically adapts sa cell-click.
-            cbo_course.SelectedValue = student.course_no;
+                //since na convert natin yung selected_row_data.Cells[3].Value.ToString() to its numeric form based sa cbo_course
+                //we can now use this to set the index.
+                //dynamically adapts sa cell-click.
+                cbo_course.SelectedValue = student.course_no;
+            }
+            
         }
 
         private void btnAddEdit_Click(object sender, EventArgs e)

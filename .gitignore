@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# But not this folder
+!prjRegis
+!prjRegis/**
+
+# (Optional) Don't ignore the .gitignore file itself
+!.gitignore

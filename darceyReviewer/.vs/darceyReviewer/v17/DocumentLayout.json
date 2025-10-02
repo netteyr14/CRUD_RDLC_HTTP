@@ -3,27 +3,31 @@
   "WorkspaceRootPath": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentsubjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -33,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmshowgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmshowgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|c:\\users\\netteyr14\\source\\repos\\darceyreviewer\\frmstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|solutionrelative:frmstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{54B38FFC-3400-4900-95D7-4DADE99EE771}|darceyReviewer.csproj|C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\classcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,52 +54,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "frmStudentSubjects.cs",
-              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
-              "RelativeDocumentMoniker": "frmStudentSubjects.cs",
-              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
-              "RelativeToolTip": "frmStudentSubjects.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAArwB0AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:55:41.023Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "frmStudentSubjects.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
-              "RelativeDocumentMoniker": "frmStudentSubjects.cs",
-              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs [Design]",
-              "RelativeToolTip": "frmStudentSubjects.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:55:39.931Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "frmStudentList.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentList.cs",
-              "RelativeDocumentMoniker": "frmStudentList.cs",
-              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentList.cs [Design]",
-              "RelativeToolTip": "frmStudentList.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:55:30.84Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "frmStudentGrades.cs",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentGrades.cs",
               "RelativeDocumentMoniker": "frmStudentGrades.cs",
@@ -107,24 +74,22 @@
               "RelativeToolTip": "frmStudentGrades.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:52:03.313Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T10:52:03.313Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "frmStudentGrades.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentGrades.cs",
               "RelativeDocumentMoniker": "frmStudentGrades.cs",
               "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentGrades.cs [Design]",
               "RelativeToolTip": "frmStudentGrades.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:51:47.454Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-02T10:51:47.454Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "frmStudentList.cs",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentList.cs",
               "RelativeDocumentMoniker": "frmStudentList.cs",
@@ -132,24 +97,22 @@
               "RelativeToolTip": "frmStudentList.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAArwB0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T10:55:32.558Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-02T10:55:32.558Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "frmShowGrades.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmShowGrades.cs",
               "RelativeDocumentMoniker": "frmShowGrades.cs",
               "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmShowGrades.cs [Design]",
               "RelativeToolTip": "frmShowGrades.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T12:28:48.706Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-01T12:28:48.706Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "frmShowGrades.cs",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmShowGrades.cs",
               "RelativeDocumentMoniker": "frmShowGrades.cs",
@@ -157,21 +120,54 @@
               "RelativeToolTip": "frmShowGrades.cs",
               "ViewState": "AgIAAEwAAAAAAAAAAAAUwGMAAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T12:30:16.036Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T12:30:16.036Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "frmStudentForm.cs",
               "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentForm.cs",
               "RelativeDocumentMoniker": "frmStudentForm.cs",
               "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentForm.cs",
               "RelativeToolTip": "frmStudentForm.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAmwJ8AAABoAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwG0AAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T15:18:44.397Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmStudentList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentList.cs",
+              "RelativeDocumentMoniker": "frmStudentList.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentList.cs [Design]",
+              "RelativeToolTip": "frmStudentList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:55:30.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmStudentSubjects.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
+              "RelativeDocumentMoniker": "frmStudentSubjects.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs [Design]",
+              "RelativeToolTip": "frmStudentSubjects.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:55:39.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmStudentSubjects.cs",
+              "DocumentMoniker": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
+              "RelativeDocumentMoniker": "frmStudentSubjects.cs",
+              "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentSubjects.cs",
+              "RelativeToolTip": "frmStudentSubjects.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAArwB0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:55:41.023Z"
             },
             {
               "$type": "Document",
@@ -183,8 +179,7 @@
               "RelativeToolTip": "classcon.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAABjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T12:50:10.427Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T12:50:10.427Z"
             },
             {
               "$type": "Document",
@@ -195,8 +190,7 @@
               "ToolTip": "C:\\Users\\Netteyr14\\source\\repos\\darceyReviewer\\frmStudentForm.cs [Design]",
               "RelativeToolTip": "frmStudentForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T14:41:53.545Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-01T14:41:53.545Z"
             }
           ]
         }
